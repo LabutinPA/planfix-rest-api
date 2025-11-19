@@ -1,0 +1,6 @@
+{
+  "api_url": "https://your-account.planfix.com/rest",
+  "api_token": "your_token_here",
+  "account": "your-account"
+}
+

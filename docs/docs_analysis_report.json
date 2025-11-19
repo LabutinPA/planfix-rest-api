@@ -1,0 +1,960 @@
+{
+  "analysis": {
+    "total_endpoints": 106,
+    "endpoints_with_fields": 36,
+    "endpoints_with_examples": 104,
+    "endpoints_with_request_body": 47,
+    "endpoints_with_detailed_responses": 106,
+    "missing_fields": [
+      {
+        "endpoint": "GET /contact/groups",
+        "reason": "Has fields parameter but no field list extracted"
+      }
+    ],
+    "missing_examples": [
+      {
+        "endpoint": "GET /comment/{id}",
+        "has_request_body": false,
+        "has_responses": true
+      },
+      {
+        "endpoint": "DELETE /comment/{id}",
+        "has_request_body": false,
+        "has_responses": true
+      }
+    ],
+    "incomplete_documentation": []
+  },
+  "recommendations": [
+    {
+      "type": "add_fields_list",
+      "endpoint": "GET /contact/groups",
+      "priority": "high",
+      "action": "Extract and document available fields for GET /contact/groups"
+    },
+    {
+      "type": "add_examples",
+      "endpoint": "GET /comment/{id}",
+      "priority": "medium",
+      "action": "Add request/response examples for GET /comment/{id}"
+    },
+    {
+      "type": "add_examples",
+      "endpoint": "DELETE /comment/{id}",
+      "priority": "medium",
+      "action": "Add request/response examples for DELETE /comment/{id}"
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /contact/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /contact/{id}",
+      "fields_count": 31
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "POST /contact/list",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for POST /contact/list",
+      "fields_count": 30
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /contact/templates",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /contact/templates",
+      "fields_count": 30
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /task/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /task/{id}",
+      "fields_count": 41
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "POST /task/list",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for POST /task/list",
+      "fields_count": 40
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /task/templates",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /task/templates",
+      "fields_count": 39
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /task/recurring",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /task/recurring",
+      "fields_count": 39
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /comment/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /comment/{id}",
+      "fields_count": 21
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /project/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /project/{id}",
+      "fields_count": 22
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /project/templates",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /project/templates",
+      "fields_count": 22
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /user/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /user/{id}",
+      "fields_count": 20
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/contact",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/contact",
+      "fields_count": 8
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/contact/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/contact/{id}",
+      "fields_count": 8
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/task",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/task",
+      "fields_count": 8
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/task/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/task/{id}",
+      "fields_count": 8
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/project",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/project",
+      "fields_count": 8
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/project/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/project/{id}",
+      "fields_count": 8
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/user",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/user",
+      "fields_count": 8
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/user/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/user/{id}",
+      "fields_count": 8
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/datatag/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/datatag/{id}",
+      "fields_count": 7
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/directory/{id}",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/directory/{id}",
+      "fields_count": 7
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /customfield/main",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /customfield/main",
+      "fields_count": 7
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /process/task/{id}/statuses",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /process/task/{id}/statuses",
+      "fields_count": 6
+    },
+    {
+      "type": "highlight_fields",
+      "endpoint": "GET /object/{id}/statuses",
+      "priority": "medium",
+      "action": "Highlight important fields like dataTags, customFieldData for GET /object/{id}/statuses",
+      "fields_count": 6
+    }
+  ],
+  "endpoints_summary": {
+    "GET /contact/{id}": {
+      "method": "GET",
+      "path": "/contact/{id}",
+      "summary": "Get contact by number",
+      "fields_count": 31,
+      "examples_count": 28
+    },
+    "POST /contact/{id}": {
+      "method": "POST",
+      "path": "/contact/{id}",
+      "summary": "Update contact by number",
+      "fields_count": 0,
+      "examples_count": 44
+    },
+    "POST /contact/list": {
+      "method": "POST",
+      "path": "/contact/list",
+      "summary": "Get list of contacts and companies",
+      "fields_count": 30,
+      "examples_count": 37
+    },
+    "POST /contact/": {
+      "method": "POST",
+      "path": "/contact/",
+      "summary": "Create contact or company",
+      "fields_count": 0,
+      "examples_count": 33
+    },
+    "POST /contact/import": {
+      "method": "POST",
+      "path": "/contact/import",
+      "summary": "Import contact list",
+      "fields_count": 0,
+      "examples_count": 28
+    },
+    "POST /contact/{id}/comments/list": {
+      "method": "POST",
+      "path": "/contact/{id}/comments/list",
+      "summary": "Get list of comments added to contact",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "POST /contact/{id}/comments/": {
+      "method": "POST",
+      "path": "/contact/{id}/comments/",
+      "summary": "Add comment",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "POST /contact/{id}/datatags/": {
+      "method": "POST",
+      "path": "/contact/{id}/datatags/",
+      "summary": "Add a data tag entry with a new comment",
+      "fields_count": 0,
+      "examples_count": 28
+    },
+    "POST /contact/{id}/datatags/{commentId}": {
+      "method": "POST",
+      "path": "/contact/{id}/datatags/{commentId}",
+      "summary": "Add a data tag entry to an existing comment",
+      "fields_count": 0,
+      "examples_count": 27
+    },
+    "POST /contact/{id}/comments/{commentId}": {
+      "method": "POST",
+      "path": "/contact/{id}/comments/{commentId}",
+      "summary": "Update comment",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /contact/{id}/files": {
+      "method": "GET",
+      "path": "/contact/{id}/files",
+      "summary": "Get contact files",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /contact/templates": {
+      "method": "GET",
+      "path": "/contact/templates",
+      "summary": "Get list of contact or company templates",
+      "fields_count": 30,
+      "examples_count": 2
+    },
+    "GET /contact/groups": {
+      "method": "GET",
+      "path": "/contact/groups",
+      "summary": "Get list of contact groups",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /contact/filters": {
+      "method": "POST",
+      "path": "/contact/filters",
+      "summary": "Get list contact filters",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /task/{id}": {
+      "method": "GET",
+      "path": "/task/{id}",
+      "summary": "Get task by number",
+      "fields_count": 41,
+      "examples_count": 27
+    },
+    "POST /task/{id}": {
+      "method": "POST",
+      "path": "/task/{id}",
+      "summary": "Update task by number",
+      "fields_count": 0,
+      "examples_count": 46
+    },
+    "POST /task/list": {
+      "method": "POST",
+      "path": "/task/list",
+      "summary": "Get list of tasks",
+      "fields_count": 40,
+      "examples_count": 39
+    },
+    "POST /task/": {
+      "method": "POST",
+      "path": "/task/",
+      "summary": "Create task",
+      "fields_count": 0,
+      "examples_count": 42
+    },
+    "POST /task/{id}/comments/list": {
+      "method": "POST",
+      "path": "/task/{id}/comments/list",
+      "summary": "Get task comments",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "POST /task/{id}/comments/": {
+      "method": "POST",
+      "path": "/task/{id}/comments/",
+      "summary": "Add comment",
+      "fields_count": 0,
+      "examples_count": 5
+    },
+    "POST /task/{id}/comments/{commentId}": {
+      "method": "POST",
+      "path": "/task/{id}/comments/{commentId}",
+      "summary": "Updating comments",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /task/{id}/datatags/": {
+      "method": "POST",
+      "path": "/task/{id}/datatags/",
+      "summary": "Add data tag entry as new comment",
+      "fields_count": 0,
+      "examples_count": 28
+    },
+    "POST /task/{id}/datatags/{commentId}": {
+      "method": "POST",
+      "path": "/task/{id}/datatags/{commentId}",
+      "summary": "Add a data tag entry to an existing comment",
+      "fields_count": 0,
+      "examples_count": 27
+    },
+    "GET /task/{id}/files": {
+      "method": "GET",
+      "path": "/task/{id}/files",
+      "summary": "Get task files",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /task/templates": {
+      "method": "GET",
+      "path": "/task/templates",
+      "summary": "Get list of task templates",
+      "fields_count": 39,
+      "examples_count": 1
+    },
+    "GET /task/recurring": {
+      "method": "GET",
+      "path": "/task/recurring",
+      "summary": "Get a list of recurring tasks",
+      "fields_count": 39,
+      "examples_count": 1
+    },
+    "POST /task/filters": {
+      "method": "POST",
+      "path": "/task/filters",
+      "summary": "Get list task filters",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /task/{id}/checklist/list": {
+      "method": "POST",
+      "path": "/task/{id}/checklist/list",
+      "summary": "Get task checklist items",
+      "fields_count": 0,
+      "examples_count": 1
+    },
+    "GET /comment/{id}": {
+      "method": "GET",
+      "path": "/comment/{id}",
+      "summary": "Get comment by number",
+      "fields_count": 21,
+      "examples_count": 0
+    },
+    "DELETE /comment/{id}": {
+      "method": "DELETE",
+      "path": "/comment/{id}",
+      "summary": "Delete comment",
+      "fields_count": 0,
+      "examples_count": 0
+    },
+    "GET /datatag/{id}": {
+      "method": "GET",
+      "path": "/datatag/{id}",
+      "summary": "Get data tag by identifier",
+      "fields_count": 3,
+      "examples_count": 2
+    },
+    "POST /datatag/list": {
+      "method": "POST",
+      "path": "/datatag/list",
+      "summary": "Get data tags",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /datatag/entry/{key}": {
+      "method": "GET",
+      "path": "/datatag/entry/{key}",
+      "summary": "Get data tag entry",
+      "fields_count": 4,
+      "examples_count": 2
+    },
+    "POST /datatag/entry/{key}": {
+      "method": "POST",
+      "path": "/datatag/entry/{key}",
+      "summary": "Update data tag entry",
+      "fields_count": 0,
+      "examples_count": 28
+    },
+    "DELETE /datatag/entry/{key}": {
+      "method": "DELETE",
+      "path": "/datatag/entry/{key}",
+      "summary": "Delete data tag entry",
+      "fields_count": 0,
+      "examples_count": 1
+    },
+    "POST /datatag/{id}/entry/list": {
+      "method": "POST",
+      "path": "/datatag/{id}/entry/list",
+      "summary": "Get list of data tag entries",
+      "fields_count": 0,
+      "examples_count": 23
+    },
+    "GET /file/{id}": {
+      "method": "GET",
+      "path": "/file/{id}",
+      "summary": "Get file by identifier",
+      "fields_count": 3,
+      "examples_count": 2
+    },
+    "POST /file/{id}": {
+      "method": "POST",
+      "path": "/file/{id}",
+      "summary": "Update file",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "DELETE /file/{id}": {
+      "method": "DELETE",
+      "path": "/file/{id}",
+      "summary": "Delete file",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /file/{id}/download": {
+      "method": "GET",
+      "path": "/file/{id}/download",
+      "summary": "Download file",
+      "fields_count": 0,
+      "examples_count": 1
+    },
+    "POST /file/{id}/attach/task": {
+      "method": "POST",
+      "path": "/file/{id}/attach/task",
+      "summary": "Attach file to task",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /file/{id}/attach/contact": {
+      "method": "POST",
+      "path": "/file/{id}/attach/contact",
+      "summary": "Attach file to contact",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /file/{id}/attach/project": {
+      "method": "POST",
+      "path": "/file/{id}/attach/project",
+      "summary": "Attach file to project",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /file/": {
+      "method": "POST",
+      "path": "/file/",
+      "summary": "Upload file",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /file/from-url/": {
+      "method": "POST",
+      "path": "/file/from-url/",
+      "summary": "Upload file by link",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "GET /project/{id}": {
+      "method": "GET",
+      "path": "/project/{id}",
+      "summary": "Get project by number",
+      "fields_count": 22,
+      "examples_count": 25
+    },
+    "POST /project/{id}": {
+      "method": "POST",
+      "path": "/project/{id}",
+      "summary": "Update project by number",
+      "fields_count": 0,
+      "examples_count": 37
+    },
+    "POST /project/list": {
+      "method": "POST",
+      "path": "/project/list",
+      "summary": "Get list of projects",
+      "fields_count": 0,
+      "examples_count": 25
+    },
+    "POST /project/": {
+      "method": "POST",
+      "path": "/project/",
+      "summary": "Create project",
+      "fields_count": 0,
+      "examples_count": 37
+    },
+    "GET /project/{id}/files": {
+      "method": "GET",
+      "path": "/project/{id}/files",
+      "summary": "Get project files",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /project/templates": {
+      "method": "GET",
+      "path": "/project/templates",
+      "summary": "Get list of project templates",
+      "fields_count": 22,
+      "examples_count": 1
+    },
+    "GET /project/groups": {
+      "method": "GET",
+      "path": "/project/groups",
+      "summary": "Get list of project groups",
+      "fields_count": 1,
+      "examples_count": 2
+    },
+    "GET /user/{id}": {
+      "method": "GET",
+      "path": "/user/{id}",
+      "summary": "Get employee by number",
+      "fields_count": 20,
+      "examples_count": 24
+    },
+    "POST /user/{id}": {
+      "method": "POST",
+      "path": "/user/{id}",
+      "summary": "Update employee by number",
+      "fields_count": 0,
+      "examples_count": 35
+    },
+    "POST /user/list": {
+      "method": "POST",
+      "path": "/user/list",
+      "summary": "Get list of employees",
+      "fields_count": 0,
+      "examples_count": 34
+    },
+    "POST /user/": {
+      "method": "POST",
+      "path": "/user/",
+      "summary": "Create employee",
+      "fields_count": 0,
+      "examples_count": 28
+    },
+    "GET /user/positions": {
+      "method": "GET",
+      "path": "/user/positions",
+      "summary": "Get list of employee positions",
+      "fields_count": 1,
+      "examples_count": 2
+    },
+    "GET /user/groups": {
+      "method": "GET",
+      "path": "/user/groups",
+      "summary": "Get list of employee groups",
+      "fields_count": 1,
+      "examples_count": 2
+    },
+    "GET /directory/{id}": {
+      "method": "GET",
+      "path": "/directory/{id}",
+      "summary": "Get directory by identifier",
+      "fields_count": 5,
+      "examples_count": 2
+    },
+    "POST /directory/list": {
+      "method": "POST",
+      "path": "/directory/list",
+      "summary": "Get list of directories",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "POST /directory/{id}/entry/": {
+      "method": "POST",
+      "path": "/directory/{id}/entry/",
+      "summary": "Add directory entry",
+      "fields_count": 0,
+      "examples_count": 27
+    },
+    "GET /directory/{id}/entry/{key}": {
+      "method": "GET",
+      "path": "/directory/{id}/entry/{key}",
+      "summary": "Get directory entry",
+      "fields_count": 4,
+      "examples_count": 1
+    },
+    "POST /directory/{id}/entry/{key}": {
+      "method": "POST",
+      "path": "/directory/{id}/entry/{key}",
+      "summary": "Update directory entry",
+      "fields_count": 0,
+      "examples_count": 28
+    },
+    "DELETE /directory/{id}/entry/{key}": {
+      "method": "DELETE",
+      "path": "/directory/{id}/entry/{key}",
+      "summary": "Delete directory entry",
+      "fields_count": 0,
+      "examples_count": 1
+    },
+    "POST /directory/{id}/entry/list": {
+      "method": "POST",
+      "path": "/directory/{id}/entry/list",
+      "summary": "Get list of directory entries",
+      "fields_count": 0,
+      "examples_count": 23
+    },
+    "GET /directory/groups": {
+      "method": "GET",
+      "path": "/directory/groups",
+      "summary": "Get list of directory groups",
+      "fields_count": 1,
+      "examples_count": 2
+    },
+    "POST /directory/{id}/filters": {
+      "method": "POST",
+      "path": "/directory/{id}/filters",
+      "summary": "Get list directory entries filters",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/type": {
+      "method": "GET",
+      "path": "/customfield/type",
+      "summary": "Get a list of a custom field types",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/contact": {
+      "method": "GET",
+      "path": "/customfield/contact",
+      "summary": "Get a list of a custom contact fields",
+      "fields_count": 8,
+      "examples_count": 2
+    },
+    "GET /customfield/contact/{id}": {
+      "method": "GET",
+      "path": "/customfield/contact/{id}",
+      "summary": "Get a list of a custom fields for contact",
+      "fields_count": 8,
+      "examples_count": 2
+    },
+    "POST /customfield/contact/": {
+      "method": "POST",
+      "path": "/customfield/contact/",
+      "summary": "Create a custom field for contact",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/group/contact": {
+      "method": "GET",
+      "path": "/customfield/group/contact",
+      "summary": "Get a list of a custom contact fields set",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /customfield/group/contact/": {
+      "method": "POST",
+      "path": "/customfield/group/contact/",
+      "summary": "Create a custom fields set for contact",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/task": {
+      "method": "GET",
+      "path": "/customfield/task",
+      "summary": "Get list of custom task fields",
+      "fields_count": 8,
+      "examples_count": 2
+    },
+    "GET /customfield/task/{id}": {
+      "method": "GET",
+      "path": "/customfield/task/{id}",
+      "summary": "Get list of custom fields for task",
+      "fields_count": 8,
+      "examples_count": 2
+    },
+    "POST /customfield/task/": {
+      "method": "POST",
+      "path": "/customfield/task/",
+      "summary": "Create a custom field for task",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/group/task": {
+      "method": "GET",
+      "path": "/customfield/group/task",
+      "summary": "Get a list of a custom task fields set",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /customfield/group/task/": {
+      "method": "POST",
+      "path": "/customfield/group/task/",
+      "summary": "Create a custom fields set for task",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/project": {
+      "method": "GET",
+      "path": "/customfield/project",
+      "summary": "Get a list of custom project fields",
+      "fields_count": 8,
+      "examples_count": 2
+    },
+    "GET /customfield/project/{id}": {
+      "method": "GET",
+      "path": "/customfield/project/{id}",
+      "summary": "Get list of custom fields for project",
+      "fields_count": 8,
+      "examples_count": 2
+    },
+    "POST /customfield/project/": {
+      "method": "POST",
+      "path": "/customfield/project/",
+      "summary": "Create a custom field for project",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/group/project": {
+      "method": "GET",
+      "path": "/customfield/group/project",
+      "summary": "Get a list of a custom project fields set",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /customfield/group/project/": {
+      "method": "POST",
+      "path": "/customfield/group/project/",
+      "summary": "Create a custom fields set for project",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/user": {
+      "method": "GET",
+      "path": "/customfield/user",
+      "summary": "Get list of custom employee fields",
+      "fields_count": 8,
+      "examples_count": 2
+    },
+    "GET /customfield/user/{id}": {
+      "method": "GET",
+      "path": "/customfield/user/{id}",
+      "summary": "Get list of custom fields for employee",
+      "fields_count": 8,
+      "examples_count": 2
+    },
+    "POST /customfield/user/": {
+      "method": "POST",
+      "path": "/customfield/user/",
+      "summary": "Create a custom field for user",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/group/user": {
+      "method": "GET",
+      "path": "/customfield/group/user",
+      "summary": "Get a list of a custom user fields set",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /customfield/group/user/": {
+      "method": "POST",
+      "path": "/customfield/group/user/",
+      "summary": "Create a custom fields set for user",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /customfield/datatag/{id}": {
+      "method": "GET",
+      "path": "/customfield/datatag/{id}",
+      "summary": "Get list of custom fields for data tag",
+      "fields_count": 7,
+      "examples_count": 2
+    },
+    "GET /customfield/directory/{id}": {
+      "method": "GET",
+      "path": "/customfield/directory/{id}",
+      "summary": "Get list of custom fields for directory",
+      "fields_count": 7,
+      "examples_count": 2
+    },
+    "GET /customfield/main": {
+      "method": "GET",
+      "path": "/customfield/main",
+      "summary": "Get list of custom main fields",
+      "fields_count": 7,
+      "examples_count": 2
+    },
+    "POST /customfield/main/": {
+      "method": "POST",
+      "path": "/customfield/main/",
+      "summary": "Create a custom main field",
+      "fields_count": 0,
+      "examples_count": 24
+    },
+    "POST /customfield/main/{id}": {
+      "method": "POST",
+      "path": "/customfield/main/{id}",
+      "summary": "Update a custom main field",
+      "fields_count": 0,
+      "examples_count": 26
+    },
+    "GET /process/task": {
+      "method": "GET",
+      "path": "/process/task",
+      "summary": "Get list of task processes",
+      "fields_count": 1,
+      "examples_count": 1
+    },
+    "GET /process/task/{id}/statuses": {
+      "method": "GET",
+      "path": "/process/task/{id}/statuses",
+      "summary": "Get list of task statuses for process",
+      "fields_count": 6,
+      "examples_count": 1
+    },
+    "GET /process/contact": {
+      "method": "GET",
+      "path": "/process/contact",
+      "summary": "Get list of contact processes",
+      "fields_count": 1,
+      "examples_count": 1
+    },
+    "GET /report/{id}": {
+      "method": "GET",
+      "path": "/report/{id}",
+      "summary": "Get report by identifier",
+      "fields_count": 2,
+      "examples_count": 2
+    },
+    "POST /report/list": {
+      "method": "POST",
+      "path": "/report/list",
+      "summary": "Get list of reports",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /report/{id}/save/list": {
+      "method": "POST",
+      "path": "/report/{id}/save/list",
+      "summary": "Get list of saved reports",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "POST /report/{id}/save/{saveId}/data": {
+      "method": "POST",
+      "path": "/report/{id}/save/{saveId}/data",
+      "summary": "Get data from saved report",
+      "fields_count": 0,
+      "examples_count": 1
+    },
+    "POST /report/{id}/generate": {
+      "method": "POST",
+      "path": "/report/{id}/generate",
+      "summary": "Generate report",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "GET /report/status/{requestId}": {
+      "method": "GET",
+      "path": "/report/status/{requestId}",
+      "summary": "Check report status and get saved report by request identifier",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "GET /ping": {
+      "method": "GET",
+      "path": "/ping",
+      "summary": "Checks the availability of the REST service",
+      "fields_count": 0,
+      "examples_count": 3
+    },
+    "GET /object/{id}": {
+      "method": "GET",
+      "path": "/object/{id}",
+      "summary": "Get object by number",
+      "fields_count": 0,
+      "examples_count": 1
+    },
+    "POST /object/list": {
+      "method": "POST",
+      "path": "/object/list",
+      "summary": "Get list of objects",
+      "fields_count": 0,
+      "examples_count": 2
+    },
+    "GET /object/{id}/statuses": {
+      "method": "GET",
+      "path": "/object/{id}/statuses",
+      "summary": "Get list of task statuses for object",
+      "fields_count": 6,
+      "examples_count": 1
+    }
+  }
+}

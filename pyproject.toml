@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planfix-rest-api"
+version = "0.5.0"
+description = "Python client library and CLI tools for Planfix REST API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Pavel Labutin", email = "labutinpa@gmail.com"}
+]
+keywords = ["planfix", "api", "client", "rest", "cli", "task-management"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Office/Business",
+]
+
+dependencies = [
+    "requests>=2.31.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/LabutinPA/planfix-rest-api"
+Repository = "https://github.com/LabutinPA/planfix-rest-api"
+Issues = "https://github.com/LabutinPA/planfix-rest-api/issues"
+
+[project.scripts]
+planfix-tasks = "planfix_cli.tasks:main"
+planfix-comments = "planfix_cli.comments:main"
+planfix-contacts = "planfix_cli.contacts:main"
+planfix-projects = "planfix_cli.projects:main"
+planfix-search = "planfix_cli.search:main"
+
+[tool.setuptools]
+packages = { find = { exclude = ["tests*"] } }
+
+[tool.setuptools.package-data]
+"planfix" = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort (organize imports)
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "UP",  # pyupgrade
+    "ARG", # flake8-unused-arguments
+    "SIM", # flake8-simplify
+]
+ignore = []
+
+[tool.ruff.lint.isort]
+known-first-party = ["planfix", "planfix_cli"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*.py" = ["E501"]  # Test docstrings and assertions
+

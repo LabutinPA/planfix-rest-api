@@ -1,0 +1,34 @@
+# Include README and LICENSE
+include README.md
+include LICENSE
+
+# Include documentation
+recursive-include docs *.md
+
+# Include sample configuration
+include config.sample.json
+
+# Exclude tests from package
+prune tests
+
+# Exclude build artifacts
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude __pycache__
+global-exclude *.egg-info
+
+# Exclude internal development files
+exclude PUBLICATION*.md
+exclude PYPI_*.md
+exclude ARCHITECTURE_REVIEW.md
+exclude architecture.md
+exclude insomnia_testing.md
+exclude CODE_ANALYSIS.md
+exclude CODERULES.md
+exclude PROJECT_CONTEXT.md
+exclude MCP_SERVER*.md
+exclude PLANFIX_TASK.md
+exclude docs/DOCS_REVIEW_REPORT.md
+exclude *.ps1
+exclude pytest.ini
+
